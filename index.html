@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alfea Akademisi - Geleceğin Büyüsünü Bugün Şekillendir</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-b from-slate-900 via-purple-900 to-slate-900">
+    
+    <!-- Sparkle Trail Effect -->
+    <div id="sparkles" class="fixed pointer-events-none"></div>
+
+    <!-- HEADER / NAVIGASYON -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-white/5 border-b border-white/10">
+        <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center gap-3 cursor-pointer hover:scale-105 transition-transform duration-300">
+                <div class="w-12 h-12 bg-gradient-to-br from-pink-300 to-purple-400 rounded-full flex items-center justify-center shadow-lg shadow-pink-500/50">
+                    <i class="fas fa-wand-magic-sparkles text-white text-xl"></i>
+                </div>
+                <div class="text-2xl font-bold alfea-logo-text">
+                    ALFEA
+                </div>
+            </div>
+
+            <!-- Navigation Menu (Glassmorphism) -->
+            <nav class="hidden md:flex items-center gap-8 px-8 py-3 rounded-full bg-white/10 backdrop-blur-md border border-white/20 shadow-xl">
+                <a href="#hakkimizda" class="text-white/80 hover:text-white transition-colors duration-300 hover:text-pink-300">Rektörün Mesajı</a>
+                <a href="#fakulteler" class="text-white/80 hover:text-white transition-colors duration-300 hover:text-pink-300">Akademik</a>
+                <a href="#haberler" class="text-white/80 hover:text-white transition-colors duration-300 hover:text-pink-300">Duyurular</a>
+                <a href="#iletisim" class="text-white/80 hover:text-white transition-colors duration-300 hover:text-pink-300">Kampüs</a>
+            </nav>
+
+            <!-- Right Actions -->
+            <div class="flex items-center gap-3">
+                <button id="lang-btn" class="px-4 py-2 text-sm text-white/70 hover:text-white transition-colors">
+                    <i class="fas fa-language"></i> TR/EN
+                </button>
+                <button class="px-6 py-2 rounded-full bg-gradient-to-r from-pink-400 to-purple-400 text-white font-semibold hover:shadow-lg hover:shadow-pink-500/50 transition-all duration-300 glow-button">
+                    <i class="fas fa-sign-in-alt mr-2"></i> Giriş Yap
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+        <!-- Animated Background Elements -->
+        <div class="absolute inset-0 opacity-30">
+            <div class="absolute top-20 left-10 w-96 h-96 bg-pink-400 rounded-full blur-3xl animate-pulse"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-purple-400 rounded-full blur-3xl animate-pulse delay-2000"></div>
+        </div>
+
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <h1 class="text-6xl md:text-7xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-pink-300 via-purple-300 to-pink-300 animate-fadeInUp" style="font-family: 'Playfair Display';">
+                Geleceğin Büyüsünü Bugün Şekillendir
+            </h1>
+            <p class="text-xl md:text-2xl text-white/70 mb-8 animate-fadeInUp animation-delay-200" style="font-family: 'Poppins';">
+                Alfea Akademisi'nde sihirli bilimler, büyü ve harf sanatı öğrenin
+            </p>
+            <div class="flex gap-4 justify-center flex-wrap animate-fadeInUp animation-delay-400">
+                <button class="px-8 py-4 bg-gradient-to-r from-pink-400 to-purple-400 text-white font-bold rounded-full hover:shadow-2xl hover:shadow-pink-500/50 transition-all duration-300 glow-button transform hover:scale-105">
+                    <i class="fas fa-book-magic mr-2"></i> Hemen Kaydol
+                </button>
+                <button class="px-8 py-4 border-2 border-white/30 text-white font-bold rounded-full hover:bg-white/10 backdrop-blur-md transition-all duration-300 transform hover:scale-105">
+                    <i class="fas fa-arrow-down mr-2"></i> Daha Fazla Bilgi
+                </button>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-white/50 text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- HIZLI ERISIM -->
+    <section class="py-16 bg-white/5 backdrop-blur-md border-t border-white/10">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 rounded-2xl bg-gradient-to-br from-pink-400/20 to-purple-400/20 border border-white/20 hover:border-pink-300/50 transition-all duration-300 cursor-pointer hover:shadow-xl hover:shadow-pink-500/20 transform hover:scale-105">
+                    <div class="text-4xl mb-4"><i class="fas fa-calendar-alt text-pink-300 drop-shadow-lg"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Ders Programı</h3>
+                    <p class="text-white/60">Tüm bölüm ve kurs zamanlamasını görebilirsiniz</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-gradient-to-br from-pink-400/20 to-purple-400/20 border border-white/20 hover:border-pink-300/50 transition-all duration-300 cursor-pointer hover:shadow-xl hover:shadow-pink-500/20 transform hover:scale-105">
+                    <div class="text-4xl mb-4"><i class="fas fa-book text-purple-300 drop-shadow-lg"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Kadim Parşömenler</h3>
+                    <p class="text-white/60">Binlerce büyü ve bilim kaynağı kütüphanemizde</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-gradient-to-br from-pink-400/20 to-purple-400/20 border border-white/20 hover:border-pink-300/50 transition-all duration-300 cursor-pointer hover:shadow-xl hover:shadow-pink-500/20 transform hover:scale-105">
+                    <div class="text-4xl mb-4"><i class="fas fa-utensils text-yellow-300 drop-shadow-lg"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Yemek Listesi</h3>
+                    <p class="text-white/60">Magix'in en lezzetli yemekleri sizi bekliyor</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AKADEMİK KADRO -->
+    <section class="py-20 relative overflow-hidden" id="akademik-kadro">
+        <!-- Animated Background Elements -->
+        <div class="absolute inset-0 opacity-20">
+            <div class="absolute top-10 right-5 w-72 h-72 bg-pink-300 rounded-full blur-3xl animate-pulse"></div>
+            <div class="absolute bottom-10 left-5 w-72 h-72 bg-purple-300 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        </div>
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl md:text-6xl font-bold mb-4 shimmer-text" style="font-family: 'Playfair Display';">
+                    ✨ Akademik Kadromuz ✨
+                </h2>
+                <p class="text-white/70 text-lg">Alfea'nın En Güçlü Dönerler ve Öğretmenleri</p>
+            </div>
+
+            <!-- Grid Akademik Kadro - Dinamik İçerik -->
+            <div id="academic-staff-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+                <!-- JavaScript tarafından doldurulacak -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAKULTELER / BÖLÜMLER -->
+    <section id="fakulteler" class="py-20 bg-white/5 backdrop-blur-md border-y border-white/10">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 shimmer-text" style="font-family: 'Playfair Display';">
+                Sihirli Akademik Programlarımız
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Kanat Büyüleri Fakültesi -->
+                <div class="group rounded-2xl overflow-hidden bg-gradient-to-br from-pink-500/20 to-purple-500/20 border border-white/20 hover:border-pink-300/50 transition-all duration-500 hover:shadow-2xl hover:shadow-pink-500/30 transform hover:scale-105 hover:z-10">
+                    <div class="p-8 space-y-4">
+                        <div class="icon-badge faculty-icon-wing book-effect mb-4">
+                            <i class="fas fa-feather-alt"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white" style="font-family: 'Playfair Display';">
+                            Kanat Büyüleri Fakültesi
+                        </h3>
+                        <p class="text-white/70">
+                            Kanat dönüşümü, uçuş kontrol ve hava büyülerinde uzmanlaşın. Bloom, Stella ve Aisha gibi harika dönerler yetiştirdik.
+                        </p>
+                        <div class="pt-4 border-t border-white/20">
+                            <ul class="space-y-2 text-white/60 text-sm">
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Temel Transformasyon</li>
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>İleri Kanat Kontrol</li>
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Dönüşüm Kombinasyonları</li>
+                            </ul>
+                        </div>
+                        <button class="w-full mt-4 py-2 bg-gradient-to-r from-pink-400 to-purple-400 text-white rounded-lg font-semibold hover:shadow-lg transition-all duration-300 glow-button text-sm">
+                            Detaylı Bilgi
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Doğa Büyüleri Fakültesi -->
+                <div class="group rounded-2xl overflow-hidden bg-gradient-to-br from-green-500/20 to-purple-500/20 border border-white/20 hover:border-green-300/50 transition-all duration-500 hover:shadow-2xl hover:shadow-green-500/30 transform hover:scale-105 hover:z-10">
+                    <div class="p-8 space-y-4">
+                        <div class="icon-badge faculty-icon-nature book-effect mb-4">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white" style="font-family: 'Playfair Display';">
+                            Doğa Büyüleri Fakültesi
+                        </h3>
+                        <p class="text-white/70">
+                            Bitki büyüleri, hayvanlara konuşmak ve doğa gücünü kontrol etmek öğrenin. Flora'nın sınıfındaki en gelişmiş kursu!
+                        </p>
+                        <div class="pt-4 border-t border-white/20">
+                            <ul class="space-y-2 text-white/60 text-sm">
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Bitki Manipülasyonu</li>
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Hayvan İletişimi</li>
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Doğa Uyumu</li>
+                            </ul>
+                        </div>
+                        <button class="w-full mt-4 py-2 bg-gradient-to-r from-green-400 to-purple-400 text-white rounded-lg font-semibold hover:shadow-lg transition-all duration-300 glow-button text-sm">
+                            Detaylı Bilgi
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Ilk Büyüleri Fakültesi -->
+                <div class="group rounded-2xl overflow-hidden bg-gradient-to-br from-blue-500/20 to-purple-500/20 border border-white/20 hover:border-blue-300/50 transition-all duration-500 hover:shadow-2xl hover:shadow-blue-500/30 transform hover:scale-105 hover:z-10">
+                    <div class="p-8 space-y-4">
+                        <div class="icon-badge faculty-icon-elemental book-effect mb-4">
+                            <i class="fas fa-fire-alt"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white" style="font-family: 'Playfair Display';">
+                            Ilk Büyüleri Fakültesi
+                        </h3>
+                        <p class="text-white/70">
+                            Ateş, su, toprak ve hava elementleri üzerinde hakim olun. Stella'nın ışık büyüleri ve Aisha'nın su kontrol tekniklerini öğrenin.
+                        </p>
+                        <div class="pt-4 border-t border-white/20">
+                            <ul class="space-y-2 text-white/60 text-sm">
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Elmental Kontrol</li>
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Güç Kombinasyonları</li>
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Savunma Tekniği</li>
+                            </ul>
+                        </div>
+                        <button class="w-full mt-4 py-2 bg-gradient-to-r from-blue-400 to-purple-400 text-white rounded-lg font-semibold hover:shadow-lg transition-all duration-300 glow-button text-sm">
+                            Detaylı Bilgi
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Tekinomans Fakültesi -->
+                <div class="group rounded-2xl overflow-hidden bg-gradient-to-br from-cyan-500/20 to-purple-500/20 border border-white/20 hover:border-cyan-300/50 transition-all duration-500 hover:shadow-2xl hover:shadow-cyan-500/30 transform hover:scale-105 hover:z-10">
+                    <div class="p-8 space-y-4">
+                        <div class="icon-badge faculty-icon-tech book-effect mb-4">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white" style="font-family: 'Playfair Display';">
+                            Tekinomans Fakültesi
+                        </h3>
+                        <p class="text-white/70">
+                            Teknomaji, arkane cihazlar ve modern büyü araçları. Teknosihir öğrencileri için ileri devre kuluçka laboratuvarı.
+                        </p>
+                        <div class="pt-4 border-t border-white/20">
+                            <ul class="space-y-2 text-white/60 text-sm">
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Teknomaji Temelleri</li>
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Cihaz Tasarımı</li>
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Enerji Yönetimi</li>
+                            </ul>
+                        </div>
+                        <button class="w-full mt-4 py-2 bg-gradient-to-r from-cyan-400 to-purple-400 text-white rounded-lg font-semibold hover:shadow-lg transition-all duration-300 glow-button text-sm">
+                            Detaylı Bilgi
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Telepath Büyüleri Fakültesi -->
+                <div class="group rounded-2xl overflow-hidden bg-gradient-to-br from-indigo-500/20 to-purple-500/20 border border-white/20 hover:border-indigo-300/50 transition-all duration-500 hover:shadow-2xl hover:shadow-indigo-500/30 transform hover:scale-105 hover:z-10">
+                    <div class="p-8 space-y-4">
+                        <div class="icon-badge faculty-icon-mind book-effect mb-4">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white" style="font-family: 'Playfair Display';">
+                            Telepath Büyüleri
+                        </h3>
+                        <p class="text-white/70">
+                            Telepatik iletişim, zihin okuma ve empatik bağlantı. Ruh tarafından seçilmiş öğrenciler için özel eğitim.
+                        </p>
+                        <div class="pt-4 border-t border-white/20">
+                            <ul class="space-y-2 text-white/60 text-sm">
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Zihin Açma</li>
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Telepatik Ağ</li>
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Duygusal Kontrol</li>
+                            </ul>
+                        </div>
+                        <button class="w-full mt-4 py-2 bg-gradient-to-r from-indigo-400 to-purple-400 text-white rounded-lg font-semibold hover:shadow-lg transition-all duration-300 glow-button text-sm">
+                            Detaylı Bilgi
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Büyü Savunması Fakültesi -->
+                <div class="group rounded-2xl overflow-hidden bg-gradient-to-br from-red-500/20 to-purple-500/20 border border-white/20 hover:border-red-300/50 transition-all duration-500 hover:shadow-2xl hover:shadow-red-500/30 transform hover:scale-105 hover:z-10">
+                    <div class="p-8 space-y-4">
+                        <div class="icon-badge faculty-icon-defense book-effect mb-4">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white" style="font-family: 'Playfair Display';">
+                            Büyü Savunması
+                        </h3>
+                        <p class="text-white/70">
+                            Kötü büyülere karşı savunma, kalkan büyüleri ve karşı saldırı tekniği. Trix'e karşı eğitim ve hazır olma.
+                        </p>
+                        <div class="pt-4 border-t border-white/20">
+                            <ul class="space-y-2 text-white/60 text-sm">
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Koruma Büyüleri</li>
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Saldırı Engelleme</li>
+                                <li><i class="fas fa-star text-yellow-300 mr-2"></i>Gruplı Savunma</li>
+                            </ul>
+                        </div>
+                        <button class="w-full mt-4 py-2 bg-gradient-to-r from-red-400 to-purple-400 text-white rounded-lg font-semibold hover:shadow-lg transition-all duration-300 glow-button text-sm">
+                            Detaylı Bilgi
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ÖĞRENCI KAYIT SISTEMI -->
+    <section id="kayit" class="py-20">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-bold text-center mb-4 text-transparent bg-clip-text bg-gradient-to-r from-pink-300 to-purple-300" style="font-family: 'Playfair Display';">
+                    Öğrenci Kayıt Sistemi
+                </h2>
+                <p class="text-center text-white/60 mb-12">
+                    Alfea Akademisi'ne katılmak için aşağıdaki formu doldurun. Kabul etmeden önce büyü testi yapılacaktır.
+                </p>
+
+                <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-8 shadow-2xl shadow-pink-500/20">
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-white font-semibold mb-2">Adı Soyadı</label>
+                                <input type="text" placeholder="Örn: Bloom Peters" class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-white/40 focus:border-pink-300 focus:outline-none transition-colors duration-300">
+                            </div>
+                            <div>
+                                <label class="block text-white font-semibold mb-2">E-posta</label>
+                                <input type="email" placeholder="örnek@alfea.com" class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-white/40 focus:border-pink-300 focus:outline-none transition-colors duration-300">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-white font-semibold mb-2">Yaşınız</label>
+                                <input type="number" placeholder="16-25" class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-white/40 focus:border-pink-300 focus:outline-none transition-colors duration-300">
+                            </div>
+                            <div>
+                                <label class="block text-white font-semibold mb-2">Tercih Ettiğiniz Bölüm</label>
+                                <select class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white focus:border-pink-300 focus:outline-none transition-colors duration-300">
+                                    <option>Kanat Büyüleri</option>
+                                    <option>Doğa Büyüleri</option>
+                                    <option>Ilk Büyüleri</option>
+                                    <option>Tekinomans</option>
+                                    <option>Telepath Büyüleri</option>
+                                    <option>Büyü Savunması</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-white font-semibold mb-2">Sihirli Yetenekleriniz Hakkında</label>
+                            <textarea placeholder="Büyü türleriniz, ilgi alanlarınız ve hedeflerinizi anlatın..." class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-white/40 focus:border-pink-300 focus:outline-none transition-colors duration-300 h-24"></textarea>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <input type="checkbox" id="terms" class="w-4 h-4">
+                            <label for="terms" class="text-white/60">Alfea Akademisi kurallarını ve Faragonda'nın öğretilerini kabul ediyorum</label>
+                        </div>
+
+                        <button type="submit" class="w-full py-3 bg-gradient-to-r from-pink-400 to-purple-400 text-white font-bold rounded-lg hover:shadow-2xl hover:shadow-pink-500/50 transition-all duration-300 glow-button transform hover:scale-105">
+                            Kaydı Tamamla
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HABERLER & DUYURULAR -->
+    <section id="haberler" class="py-20 bg-white/5 backdrop-blur-md border-y border-white/10">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 shimmer-text" style="font-family: 'Playfair Display';">
+                Magix'de Bu Hafta
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <article class="rounded-2xl overflow-hidden bg-gradient-to-br from-pink-500/20 to-purple-500/20 border border-white/20 hover:border-pink-300/50 transition-all duration-300 hover:shadow-xl hover:shadow-pink-500/20 group cursor-pointer transform hover:scale-105">
+                    <div class="h-48 bg-gradient-to-br from-pink-400 to-purple-400 flex items-center justify-center overflow-hidden group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-star text-white text-8xl opacity-20"></i>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-xl font-bold text-white flex-1">Ylor Turnuvası Başlıyor!</h3>
+                            <span class="text-xs bg-pink-400/50 text-white px-3 py-1 rounded-full">19 Nis</span>
+                        </div>
+                        <p class="text-white/70">
+                            Alfea'nın en iyi dönerler arasında şampiyonluğu belirlemek için turnuva başlıyor. Tüm bölümler katılabilir!
+                        </p>
+                        <button class="text-pink-300 font-semibold hover:text-pink-200 transition-colors">
+                            Devamını Oku <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="rounded-2xl overflow-hidden bg-gradient-to-br from-purple-500/20 to-blue-500/20 border border-white/20 hover:border-purple-300/50 transition-all duration-300 hover:shadow-xl hover:shadow-purple-500/20 group cursor-pointer transform hover:scale-105">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-blue-400 flex items-center justify-center overflow-hidden group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-book text-white text-8xl opacity-20"></i>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-xl font-bold text-white flex-1">Kütüphane Sergisi Açılıyor</h3>
+                            <span class="text-xs bg-purple-400/50 text-white px-3 py-1 rounded-full">21 Nis</span>
+                        </div>
+                        <p class="text-white/70">
+                            Kadim Parşömenler Kütüphanesinde antik büyü kaynakları sergisi. Tarih ve büyü meraklıları için zorunlu ziyaret!
+                        </p>
+                        <button class="text-purple-300 font-semibold hover:text-purple-200 transition-colors">
+                            Devamını Oku <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="rounded-2xl overflow-hidden bg-gradient-to-br from-green-500/20 to-cyan-500/20 border border-white/20 hover:border-green-300/50 transition-all duration-300 hover:shadow-xl hover:shadow-green-500/20 group cursor-pointer transform hover:scale-105">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-cyan-400 flex items-center justify-center overflow-hidden group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-leaf text-white text-8xl opacity-20"></i>
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <div class="flex justify-between items-start">
+                            <h3 class="text-xl font-bold text-white flex-1">Flora'nın Bahçesi Açılışı</h3>
+                            <span class="text-xs bg-green-400/50 text-white px-3 py-1 rounded-full">22 Nis</span>
+                        </div>
+                        <p class="text-white/70">
+                            Doğa büyüleri fakültesi tarafından hazırlanan sihirli bahçe seremonisi. Nadir bitkileri görmek için bu şansı kaçırmayın!
+                        </p>
+                        <button class="text-green-300 font-semibold hover:text-green-200 transition-colors">
+                            Devamını Oku <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="iletisim" class="bg-white/5 backdrop-blur-md border-t border-white/20 py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <!-- Logo Column -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                        <div class="w-10 h-10 bg-gradient-to-br from-pink-300 to-purple-400 rounded-full flex items-center justify-center">
+                            <i class="fas fa-wand-magic-sparkles text-white text-lg"></i>
+                        </div>
+                        <span class="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-pink-300 to-purple-300" style="font-family: 'Playfair Display';">ALFEA</span>
+                    </div>
+                    <p class="text-white/60">Geleceğin Büyüsünü Bugün Şekillendir</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Hızlı Bağlantılar</h4>
+                    <ul class="space-y-2 text-white/60 text-sm">
+                        <li><a href="#" class="hover:text-pink-300 transition-colors">Hakkımızda</a></li>
+                        <li><a href="#" class="hover:text-pink-300 transition-colors">Akademik</a></li>
+                        <li><a href="#" class="hover:text-pink-300 transition-colors">Giriş Yap</a></li>
+                        <li><a href="#" class="hover:text-pink-300 transition-colors">İletişim</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Kaynaklar</h4>
+                    <ul class="space-y-2 text-white/60 text-sm">
+                        <li><a href="#" class="hover:text-pink-300 transition-colors">Kadim Parşömenler</a></li>
+                        <li><a href="#" class="hover:text-pink-300 transition-colors">Ders Programı</a></li>
+                        <li><a href="#" class="hover:text-pink-300 transition-colors">Yemek Listesi</a></li>
+                        <li><a href="#" class="hover:text-pink-300 transition-colors">Magix Haritası</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">İletişim</h4>
+                    <ul class="space-y-2 text-white/60 text-sm">
+                        <li><i class="fas fa-map-marker-alt text-pink-300 mr-2"></i>Magix, Cloud Tower Bölgesi</li>
+                        <li><i class="fas fa-phone text-pink-300 mr-2"></i>+39 06 1234 5678</li>
+                        <li><i class="fas fa-envelope text-pink-300 mr-2"></i>bilgi@alfea.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Social Media -->
+            <div class="border-t border-white/20 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-white/60 text-sm mb-4 md:mb-0">
+                    © 2026 Alfea Akademisi. Tüm hakları saklıdır. Magix Evreninin Bir Parçası.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-pink-400/30 flex items-center justify-center transition-all duration-300">
+                        <i class="fab fa-twitter text-white"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-pink-400/30 flex items-center justify-center transition-all duration-300">
+                        <i class="fab fa-instagram text-white"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-pink-400/30 flex items-center justify-center transition-all duration-300">
+                        <i class="fab fa-facebook text-white"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-pink-400/30 flex items-center justify-center transition-all duration-300">
+                        <i class="fab fa-discord text-white"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Animated Background Lights -->
+        <div class="absolute inset-0">
+            <div class="absolute top-20 left-10 w-96 h-96 bg-pink-500/20 rounded-full blur-3xl animate-pulse"></div>
+            <div class="absolute bottom-40 right-20 w-96 h-96 bg-purple-500/20 rounded-full blur-3xl animate-pulse" style="animation-delay: 2s;"></div>
+            <div class="absolute top-1/2 left-1/2 w-96 h-96 bg-blue-400/10 rounded-full blur-3xl animate-pulse" style="animation-delay: 4s;"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="relative z-10 container mx-auto px-4 text-center">
+            <h1 class="text-6xl md:text-8xl font-black text-transparent bg-clip-text bg-gradient-to-r from-pink-300 via-purple-300 to-blue-300 mb-6 leading-tight animate-fade-in-up" style="font-family: 'Playfair Display';">
+                Geleceğin Büyüsünü<br>Bugün Şekillendir
+            </h1>
+            <p class="text-xl md:text-2xl text-white/70 mb-12 max-w-2xl mx-auto animate-fade-in-up" style="animation-delay: 0.2s;">
+                Alfea Akademisi'ne Hoş Geldiniz - Sihir, Bilim ve Sanatın Kesiştiği Yer
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center animate-fade-in-up" style="animation-delay: 0.4s;">
+                <button class="px-8 py-4 bg-gradient-to-r from-pink-400 to-pink-500 text-white rounded-full font-bold hover:scale-105 transition-transform duration-300 glow-button">
+                    <i class="fas fa-star mr-2"></i> Kayıt Ol
+                </button>
+                <button class="px-8 py-4 border-2 border-white/50 text-white rounded-full font-bold hover:bg-white/10 transition-colors duration-300">
+                    <i class="fas fa-book mr-2"></i> Daha Fazla Bilgi
+                </button>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+                <i class="fas fa-chevron-down text-pink-300/70 text-2xl"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUICK ACCESS SECTION -->
+    <section class="py-16 px-4 relative z-20">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-bold text-white text-center mb-12" style="font-family: 'Playfair Display';">Hızlı Erişim</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Quick Access Card 1 -->
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-pink-500 to-purple-500 rounded-3xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-8 hover:bg-white/15 transition-all duration-300 cursor-pointer">
+                        <div class="text-5xl mb-4"><i class="fas fa-calendar text-pink-400"></i></div>
+                        <h3 class="text-xl font-bold text-white mb-2">Ders Programı</h3>
+                        <p class="text-white/60">Tüm derslerin güncel takvimini görüntüle</p>
+                    </div>
+                </div>
+
+                <!-- Quick Access Card 2 -->
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-purple-500 to-blue-500 rounded-3xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-8 hover:bg-white/15 transition-all duration-300 cursor-pointer">
+                        <div class="text-5xl mb-4"><i class="fas fa-book-sparkles text-purple-400"></i></div>
+                        <h3 class="text-xl font-bold text-white mb-2">Kadim Parşömenler</h3>
+                        <p class="text-white/60">Sihirli Kütüphanemize erişin</p>
+                    </div>
+                </div>
+
+                <!-- Quick Access Card 3 -->
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-500 to-pink-500 rounded-3xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-8 hover:bg-white/15 transition-all duration-300 cursor-pointer">
+                        <div class="text-5xl mb-4"><i class="fas fa-utensils text-blue-400"></i></div>
+                        <h3 class="text-xl font-bold text-white mb-2">Yemek Listesi</h3>
+                        <p class="text-white/60">Haftanın ruhani yemekleri</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+        <div class="container mx-auto">
+            <h2 class="text-5xl font-bold text-white text-center mb-16" style="font-family: 'Playfair Display';">Magix Boyutunda Bu Hafta</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- News Card 1 -->
+                <div class="news-card group relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-pink-500/30 to-purple-500/30 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300 h-full">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="inline-block px-4 py-2 bg-pink-500/30 text-pink-300 rounded-full text-xs font-semibold">Etkinlik</span>
+                            <span class="text-white/50 text-sm">20 Nisan 2026</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">İlkbahar Sihirli Festivali</h3>
+                        <p class="text-white/70 mb-6">Alfea'nın en renkli etkinliği olan İlkbahar Festivali başlıyor! Büyülü gösteriler, müzik ve eğlence sizi bekliyor.</p>
+                        <button class="text-pink-400 font-semibold hover:text-pink-300 transition-colors">
+                            Daha Fazla Oku <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- News Card 2 -->
+                <div class="news-card group relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-purple-500/30 to-blue-500/30 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300 h-full">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="inline-block px-4 py-2 bg-purple-500/30 text-purple-300 rounded-full text-xs font-semibold">Akademik</span>
+                            <span class="text-white/50 text-sm">18 Nisan 2026</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Transformasyon Sihri Uzmanlaşma Programı</h3>
+                        <p class="text-white/70 mb-6">Yeni sezon için özel hazırlanmış transformasyon sihri dersleri açılmıştır. Kayıtlar 24 Nisan'a kadar devam edecek.</p>
+                        <button class="text-purple-400 font-semibold hover:text-purple-300 transition-colors">
+                            Daha Fazla Oku <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- News Card 3 -->
+                <div class="news-card group relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-blue-500/30 to-cyan-500/30 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300 h-full">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="inline-block px-4 py-2 bg-blue-500/30 text-blue-300 rounded-full text-xs font-semibold">Spor</span>
+                            <span class="text-white/50 text-sm">19 Nisan 2026</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Bulutlarda Uçuş Yarışması</h3>
+                        <p class="text-white/70 mb-6">Alfea'nın en heyecanlı spor etkinliği: Bulutlarda Uçuş Yarışması! Tüm öğrenciler katılmaya davet edilmektedir.</p>
+                        <button class="text-blue-400 font-semibold hover:text-blue-300 transition-colors">
+                            Daha Fazla Oku <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- News Card 4 -->
+                <div class="news-card group relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-green-500/30 to-emerald-500/30 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300 h-full">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="inline-block px-4 py-2 bg-green-500/30 text-green-300 rounded-full text-xs font-semibold">Sosyal</span>
+                            <span class="text-white/50 text-sm">17 Nisan 2026</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Doğa Koruma Projesi Başladı</h3>
+                        <p class="text-white/70 mb-6">Doğa Sihri Bölümü, Magix ormanlarını koruma projesi başlattı. Gönüllü öğrenci ve öğretmenleri bekliyoruz.</p>
+                        <button class="text-green-400 font-semibold hover:text-green-300 transition-colors">
+                            Daha Fazla Oku <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STUDENT REGISTRATION SYSTEM -->
+    <section id="kayit" class="py-20 px-4 relative z-20">
+        <div class="container mx-auto max-w-4xl">
+            <h2 class="text-5xl font-bold text-center mb-12 shimmer-text" style="font-family: 'Playfair Display';">Öğrenci Kayıt Sistemi</h2>
+            
+            <div class="bg-white/5 backdrop-blur-xl border border-white/20 rounded-3xl p-12">
+                <form id="registration-form" class="space-y-6">
+                    <!-- Name -->
+                    <div>
+                        <label class="block text-white font-semibold mb-3">Tam Adınız</label>
+                        <input type="text" placeholder="Adınız Soyadınız" class="w-full px-6 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-none focus:border-pink-400/50 transition-colors">
+                    </div>
+
+                    <!-- Email -->
+                    <div>
+                        <label class="block text-white font-semibold mb-3">E-mail Adresiniz</label>
+                        <input type="email" placeholder="ornek@alfea.edu.mx" class="w-full px-6 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-none focus:border-pink-400/50 transition-colors">
+                    </div>
+
+                    <!-- Faculty Selection -->
+                    <div>
+                        <label class="block text-white font-semibold mb-3">Tercih Ettiğiniz Bölüm</label>
+                        <select class="w-full px-6 py-3 rounded-lg bg-white/10 border border-white/20 text-white focus:outline-none focus:border-pink-400/50 transition-colors">
+                            <option class="bg-slate-900 text-white">Bölüm Seçiniz</option>
+                            <option class="bg-slate-900 text-white">Sihirli Bilimler</option>
+                            <option class="bg-slate-900 text-white">Dönüşüm Sanatları</option>
+                            <option class="bg-slate-900 text-white">Müzikal Büyü</option>
+                            <option class="bg-slate-900 text-white">Doğa Sihri</option>
+                            <option class="bg-slate-900 text-white">Silah ve Strateji</option>
+                            <option class="bg-slate-900 text-white">Empati ve İyi Niyet</option>
+                        </select>
+                    </div>
+
+                    <!-- Message -->
+                    <div>
+                        <label class="block text-white font-semibold mb-3">Neden Alfea'yı Seçtiniz?</label>
+                        <textarea placeholder="Bize kendinizden bahsedin..." rows="5" class="w-full px-6 py-3 rounded-lg bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-none focus:border-pink-400/50 transition-colors resize-none"></textarea>
+                    </div>
+
+                    <!-- Checkbox -->
+                    <div class="flex items-center">
+                        <input type="checkbox" id="terms" class="w-5 h-5 accent-pink-400 cursor-pointer">
+                        <label for="terms" class="ml-3 text-white/80 cursor-pointer">Alfea Akademisi şartlarını kabul ediyorum</label>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="w-full px-8 py-4 bg-gradient-to-r from-pink-400 to-purple-500 text-white rounded-lg font-bold hover:scale-105 transition-transform duration-300 glow-button">
+                        <i class="fas fa-paper-plane mr-2"></i> Başvuruyu Gönder
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CAMPUS LIFE SECTION -->
+    <section id="iletisim" class="py-20 px-4 relative z-20">
+        <div class="container mx-auto">
+            <h2 class="text-5xl font-bold text-center mb-16 shimmer-text" style="font-family: 'Playfair Display';">Kampüste Yaşam</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Dorm Life -->
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-pink-500/30 to-purple-500/30 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8 text-center hover:bg-white/10 transition-all duration-300">
+                        <div class="text-6xl mb-4"><i class="fas fa-building text-pink-400 drop-shadow-lg"></i></div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Yurt Yaşamı</h3>
+                        <p class="text-white/70 mb-6">Magix mimarisiyle tasarlanmış, konforlu yurt odaları. Her oda sihirli ısınma sistemiyle donatılmıştır.</p>
+                        <ul class="text-white/60 text-sm space-y-2">
+                            <li><i class="fas fa-check text-pink-400 mr-2"></i>Tek veya Çift Oda</li>
+                            <li><i class="fas fa-check text-pink-400 mr-2"></i>24/7 Güvenlik</li>
+                            <li><i class="fas fa-check text-pink-400 mr-2"></i>Sihirli Asansörler</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Library -->
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-purple-500/30 to-blue-500/30 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8 text-center hover:bg-white/10 transition-all duration-300">
+                        <div class="text-6xl mb-4"><i class="fas fa-book-open text-purple-400 drop-shadow-lg"></i></div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Kadim Kütüphane</h3>
+                        <p class="text-white/70 mb-6">Milyonlarca sihirli kitap, parşömen ve antika metinleri içeren devasa kütüphane.</p>
+                        <ul class="text-white/60 text-sm space-y-2">
+                            <li><i class="fas fa-check text-purple-400 mr-2"></i>Sihirli Katalog Sistemi</li>
+                            <li><i class="fas fa-check text-purple-400 mr-2"></i>Sessiz Çalışma Odaları</li>
+                            <li><i class="fas fa-check text-purple-400 mr-2"></i>Antika Koleksiyonu</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Sports -->
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-blue-500/30 to-cyan-500/30 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8 text-center hover:bg-white/10 transition-all duration-300">
+                        <div class="text-6xl mb-4"><i class="fas fa-person-hiking text-blue-400 drop-shadow-lg"></i></div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Spor Tesisleri</h3>
+                        <p class="text-white/70 mb-6">Bulut sporları alanı, sihirli dövüş sahnesi ve eğitim sihri atölyesiyle donatılmış tesisler.</p>
+                        <ul class="text-white/60 text-sm space-y-2">
+                            <li><i class="fas fa-check text-blue-400 mr-2"></i>Bulut Yarışı Pisti</li>
+                            <li><i class="fas fa-check text-blue-400 mr-2"></i>Dövüş Antrenmanı</li>
+                            <li><i class="fas fa-check text-blue-400 mr-2"></i>Eğitim Alanları</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Campus Facilities -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
+                <!-- Cafeteria -->
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-yellow-500/30 to-orange-500/30 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8 text-center hover:bg-white/10 transition-all duration-300">
+                        <div class="text-6xl mb-4"><i class="fas fa-utensils text-yellow-400 drop-shadow-lg"></i></div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Yemekhane</h3>
+                        <p class="text-white/70">Magix'in en iyi şefleri tarafından hazırlanan ruhani yemekler her gün servis edilir.</p>
+                    </div>
+                </div>
+
+                <!-- Student Center -->
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-green-500/30 to-emerald-500/30 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8 text-center hover:bg-white/10 transition-all duration-300">
+                        <div class="text-6xl mb-4"><i class="fas fa-users text-green-400 drop-shadow-lg"></i></div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Sosyal Merkez</h3>
+                        <p class="text-white/70">Buluşma, etkinlikler ve sosyal aktiviteler için sihirli tasarlanmış merkez.</p>
+                    </div>
+                </div>
+
+                <!-- Medical Center -->
+                <div class="group relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-red-500/30 to-pink-500/30 rounded-2xl blur opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8 text-center hover:bg-white/10 transition-all duration-300">
+                        <div class="text-6xl mb-4"><i class="fas fa-hospital text-red-400 drop-shadow-lg"></i></div>
+                        <h3 class="text-2xl font-bold text-white mb-3">Sihirli Sağlık Merkezi</h3>
+                        <p class="text-white/70">24/7 tıbbi destek ve sihirli iyileştirme hizmetleriyle dolu modern tesis.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="py-20 px-4 relative z-20">
+        <div class="container mx-auto">
+            <h2 class="text-5xl font-bold text-white text-center mb-16" style="font-family: 'Playfair Display';">İletişim Bilgileri</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                <!-- Email -->
+                <div class="bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8">
+                    <div class="icon-badge contact-icon mb-4 mx-auto"><i class="fas fa-envelope"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">E-mail</h3>
+                    <a href="mailto:info@alfea.edu.mx" class="text-pink-300 hover:text-pink-200 transition-colors">info@alfea.edu.mx</a>
+                </div>
+
+                <!-- Phone -->
+                <div class="bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8">
+                    <div class="icon-badge contact-icon mb-4 mx-auto"><i class="fas fa-phone"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Telefon</h3>
+                    <a href="tel:+123456789" class="text-purple-300 hover:text-purple-200 transition-colors">+1 (234) 567-8900</a>
+                </div>
+
+                <!-- Location -->
+                <div class="bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8">
+                    <div class="icon-badge contact-icon mb-4 mx-auto"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Adres</h3>
+                    <p class="text-blue-300">Magix Boyutu, Kuzey Kraliçelikleri</p>
+                </div>
+
+                <!-- Social Media -->
+                <div class="bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl p-8">
+                    <div class="icon-badge contact-icon mb-4 mx-auto"><i class="fas fa-share-alt"></i></div>
+                    <h3 class="text-xl font-bold text-white mb-2">Sosyal Medya</h3>
+                    <div class="flex gap-4 justify-center">
+                        <a href="#" class="text-yellow-300 hover:text-yellow-200 transition-colors"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-yellow-300 hover:text-yellow-200 transition-colors"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-yellow-300 hover:text-yellow-200 transition-colors"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REKTÖRÜN MESAJI -->
+    <section id="hakkimizda" class="py-20 relative bg-white/5 backdrop-blur-xl border-t border-white/10">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 animate-fadeInLeft">
+                    <h2 class="text-4xl md:text-5xl font-bold shimmer-text" style="font-family: 'Playfair Display';">
+                        Rektörün Mesajı
+                    </h2>
+                    <p class="text-white/80 text-lg leading-relaxed">
+                        Alfea Akademisi olarak, her bir öğrencinin içindeki büyüyü ortaya çıkarmak için buradayız. Başkan Faragonda'nın vizyonu altında, biz sadece sihirli bilimler öğretmiyoruz - gençleri Magix evreni ve ötesinin kütüğü olmaya hazırlıyoruz.
+                    </p>
+                    <p class="text-white/80 text-lg leading-relaxed">
+                        Her gün öğrencilerimizin güç, cesaret ve kardeşlik öğrenmelerini görüyorum. Siz Alfea'ya geldiğinizde, sadece bir akademiye değil, bir aile ve bir misyona katılıyorsunuz.
+                    </p>
+                    <p class="text-pink-300 font-semibold italic">
+                        — Başkan Faragonda
+                    </p>
+                </div>
+                <div class="relative h-96 animate-fadeInRight">
+                    <div class="absolute inset-0 bg-gradient-to-br from-pink-400/30 to-purple-400/30 rounded-3xl border border-white/20 backdrop-blur-md flex items-center justify-center">
+                        <i class="fas fa-castle text-8xl text-white/20"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-white/10 bg-white/5 backdrop-blur-xl py-12 px-4 relative z-20">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <!-- About -->
+                <div>
+                    <h3 class="text-white font-bold mb-4">Alfea Akademisi</h3>
+                    <p class="text-white/60 text-sm">Sihir, bilim ve sanatın buluştuğu yer. Geleceğin büyüsünü bugün şekillendirin.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-white font-bold mb-4">Hızlı Linkler</h3>
+                    <ul class="text-white/60 text-sm space-y-2">
+                        <li><a href="#" class="hover:text-white transition-colors">Akademik</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Kampüs</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Giriş Yap</a></li>
+                    </ul>
+                </div>
+
+                <!-- Resources -->
+                <div>
+                    <h3 class="text-white font-bold mb-4">Kaynaklar</h3>
+                    <ul class="text-white/60 text-sm space-y-2">
+                        <li><a href="#" class="hover:text-white transition-colors">Destek Merkezi</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Canlı Sohbet</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">SSS</a></li>
+                    </ul>
+                </div>
+
+                <!-- Legal -->
+                <div>
+                    <h3 class="text-white font-bold mb-4">Yasal</h3>
+                    <ul class="text-white/60 text-sm space-y-2">
+                        <li><a href="#" class="hover:text-white transition-colors">Gizlilik Politikası</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Kullanım Şartları</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">İletişim</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 text-center">
+                <p class="text-white/50 text-sm mb-4">
+                    © 2026 Alfea Akademisi. Tüm Hakları Saklıdır. ✨
+                </p>
+                <p class="text-white/40 text-xs">
+                    Alfea Akademisi - Winx Club Evreninin Resmi Eğitim Kurumu
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

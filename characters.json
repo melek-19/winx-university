@@ -1,0 +1,284 @@
+{
+  "academicStaff": [
+    {
+      "id": 1,
+      "name": "Faragonda",
+      "role": "Başkan & Kurucusu",
+      "department": "Akademi İdaresi",
+      "specialty": "Genel Büyü Yönetimi",
+      "bio": "Alfea Akademisi'nin kurucusu ve başkanı. Binlerce yıllık deneyim ve büyülü bilgiye sahip.",
+      "color": "from-purple-600 to-indigo-600",
+      "icon": "👑",
+      "photo": "faragonda.jpg",
+      "courses": [{"name": "Akademik Yönetim ve Liseler", "code": "AD101"}, {"name": "Büyülü Tarih ve Kültür", "code": "AD201"}],
+      "achievements": ["Alfea'yı kurdu", "Magix barışçıl", "Trix'e karşı lider"]
+    },
+    {
+      "id": 2,
+      "name": "Bloom",
+      "role": "Ilk Büyüleri Dekanı",
+      "department": "Ilk Büyüleri Fakültesi",
+      "specialty": "Ateş Büyüleri, Dönüşüm Büyüleri",
+      "bio": "Genç ama güçlü bir döner. Ateş büyülerinde uzman ve Winx'in lideri.",
+      "color": "from-red-500 to-orange-500",
+      "icon": "🔥",
+      "photo": "bloom.jpg",
+      "courses": [
+        {"name": "Ateş Büyülerinin Temelleri", "code": "IB101"},
+        {"name": "Dönüşüm ve Kanat Geliştirme", "code": "IB201"},
+        {"name": "İleri Ateş Sihri", "code": "IB301"}
+      ],
+      "achievements": ["Dönüştürme ustası", "Ateş büyüleri lider", "Kaos ayrıntı"]
+    },
+    {
+      "id": 3,
+      "name": "Stella",
+      "role": "Kanat Büyüleri Dekanı",
+      "department": "Kanat Büyüleri Fakültesi",
+      "specialty": "Işık Büyüleri, Kanat Dönüşümü",
+      "bio": "Prensesi ve Solaria'nın sahibi. Işık büyülerinde en iyi öğretmen.",
+      "color": "from-yellow-400 to-pink-400",
+      "icon": "✨",
+      "photo": "stella.jpg",
+      "courses": [{"name": "Işık Büyülerinin Temelleri", "code": "KB101"}, {"name": "Kanat Dönüşümü Teknikleri", "code": "KB201"}, {"name": "Güneş Büyüleri", "code": "KB301"}],
+      "achievements": ["Işık büyüleri uzmanı", "Kanat dönüşüm eğitmeni", "Prenses"]
+    },
+    {
+      "id": 4,
+      "name": "Flora",
+      "role": "Doğa Büyüleri Dekanı",
+      "department": "Doğa Büyüleri Fakültesi",
+      "specialty": "Bitki Büyüleri, Doğa Kontrol",
+      "bio": "Linfiea prensesi. Doğa büyülerine derin bir bağlantısı vardır.",
+      "color": "from-green-500 to-teal-500",
+      "icon": "🌿",
+      "photo": "flora.jpg",
+      "courses": [{"name": "Bitki Büyülerinin Temelleri", "code": "DB101"}, {"name": "Doğa Kontrol Teknikleri", "code": "DB201"}, {"name": "Biyomaji ve Çevre", "code": "DB301"}],
+      "achievements": ["Bitki manipülasyonu master", "Doğa çiftçi", "Linfiea prensesi"]
+    },
+    {
+      "id": 5,
+      "name": "Aisha",
+      "role": "Büyü Savunması Dekanı",
+      "department": "Büyü Savunması Fakültesi",
+      "specialty": "Su Büyüleri, Savunma Tekniği",
+      "bio": "Andros'un prensesi. Su büyülerine hakim ve kuvvetli bir savaşçı.",
+      "color": "from-blue-500 to-cyan-500",
+      "icon": "💧",
+      "photo": "aisha.jpg",
+      "courses": [{"name": "Su Büyülerinin Temelleri", "code": "BSD101"}, {"name": "Savunma Teknikleri", "code": "BSD201"}, {"name": "Su Dönüşümü ve Kanat", "code": "BSD301"}],
+      "achievements": ["Su kontrol ustası", "Savunma taktiği", "Andros prensesi"]
+    },
+    {
+      "id": 6,
+      "name": "Tecna",
+      "role": "Tekinomans Dekanı",
+      "department": "Tekinomans Fakültesi",
+      "specialty": "Teknomaji, Cihaz Tasarımı",
+      "bio": "Zenith'in prensesi. Teknoloji ve büyü kombinasyonunda deha.",
+      "color": "from-cyan-600 to-blue-600",
+      "icon": "⚡",
+      "photo": "tecna.jpg",
+      "courses": [{"name": "Teknomaji Temelleri", "code": "TM101"}, {"name": "Cihaz Tasarımı ve İnşası", "code": "TM201"}, {"name": "Dijital Büyü ve Program Yazılımı", "code": "TM301"}],
+      "achievements": ["Teknomaji uzmanı", "Cihaz tasarımcısı", "Zenith prensesi"]
+    },
+    {
+      "id": 7,
+      "name": "Musa",
+      "role": "Telepath Büyüleri Dekanı",
+      "department": "Telepath Büyüleri Fakültesi",
+      "specialty": "Ses Büyüleri, Telepatik İletişim",
+      "bio": "Melodia'nın prensesi. Müzik ve ses büyülerine sahip, duygusal bağlantı uzmanı.",
+      "color": "from-purple-500 to-pink-500",
+      "icon": "🎵",
+      "photo": "musa.jpg",
+      "courses": [{"name": "Ses Büyülerinin Temelleri", "code": "TB101"}, {"name": "Telepatik İletişim", "code": "TB201"}, {"name": "Müzikal Sihir ve Harmonya", "code": "TB301"}],
+      "achievements": ["Ses büyüleri lider", "Telepatik iletişim", "Melodia prensesi"]
+    },
+    {
+      "id": 8,
+      "name": "Griselda",
+      "role": "Fiziksel Eğitim & Savunma Öğretmeni",
+      "department": "Eğitim Bölümü",
+      "specialty": "Dövüş Sanatları, Fiziksel Antrenman",
+      "bio": "Sert ama adil bir eğitmen. Tüm öğrencilerin fiziksel güçlerini geliştirmelerine yardımcı olur.",
+      "color": "from-slate-600 to-gray-600",
+      "icon": "💪",
+      "photo": "griselda.jpg",
+      "courses": [{"name": "Fiziksel Eğitim ve Antrenman", "code": "EG101"}, {"name": "Dövüş Sanatları Temelleri", "code": "EG201"}],
+      "achievements": ["Dövüş eğitmeni", "Fiziksel kondisyon uzmanı", "Disiplin lider"]
+    },
+    {
+      "id": 9,
+      "name": "Sky",
+      "role": "Askeri Eğitim & Taktik Öğretmeni",
+      "department": "Eğitim Bölümü",
+      "specialty": "Strateji, Askeri Taktik, Liderlik",
+      "bio": "Evryon prinsesi. Askeri eğitim ve strateji konusunda uzman pilot.",
+      "color": "from-blue-700 to-indigo-700",
+      "icon": "🛡️",
+      "photo": "sky.jpg",
+      "courses": [{"name": "Askeri Strateji ve Taktik", "code": "AT101"}, {"name": "Liderlik ve Komuta", "code": "AT201"}],
+      "achievements": ["Askeri stratejist", "Uçak pilotu", "Liderlik eğitmeni"]
+    },
+    {
+      "id": 10,
+      "name": "Brandon",
+      "role": "Kanat Uçuş & Hava Taktiği Öğretmeni",
+      "department": "Eğitim Bölümü",
+      "specialty": "Kanat Kontrolü, Hava Manevrası",
+      "bio": "Evryon'un başkomutanı. Kanat uçuşu ve hava taktiğinde en deneyimli.",
+      "color": "from-amber-600 to-orange-600",
+      "icon": "🦅",
+      "photo": "brandon.jpg",
+      "courses": [{"name": "Kanat Uçuş Teknikleri", "code": "KT101"}, {"name": "Hava Manevrası ve Uçak Pilotajı", "code": "KT201"}],
+      "achievements": ["Kanat uçuş ustası", "Hava taktiği", "Paladin"]
+    }
+  ],
+  "winxCharacters": {
+    "mainFairies": [
+      {
+        "name": "Bloom",
+        "powers": ["Ateş Büyüleri", "Ruh Büyüleri", "Dönüşüm"],
+        "origin": "Dünya",
+        "kingdom": "Domino",
+        "color": "#FF6B35"
+      },
+      {
+        "name": "Stella",
+        "powers": ["Işık Büyüleri", "Güneş Büyüleri", "Kanat"],
+        "origin": "Solaria",
+        "kingdom": "Solaria",
+        "color": "#FFD700"
+      },
+      {
+        "name": "Flora",
+        "powers": ["Doğa Büyüleri", "Bitki Kontrol", "Kanat"],
+        "origin": "Linfiea",
+        "kingdom": "Linfiea",
+        "color": "#228B22"
+      },
+      {
+        "name": "Musa",
+        "powers": ["Ses Büyüleri", "Müzik Büyüleri", "Kanat"],
+        "origin": "Melodia",
+        "kingdom": "Melodia",
+        "color": "#9B59B6"
+      },
+      {
+        "name": "Aisha",
+        "powers": ["Su Büyüleri", "Dağınık Kanat", "Savunma"],
+        "origin": "Andros",
+        "kingdom": "Andros",
+        "color": "#4169E1"
+      },
+      {
+        "name": "Tecna",
+        "powers": ["Teknomaji", "Dijital Dünya", "Kanat"],
+        "origin": "Zenith",
+        "kingdom": "Zenith",
+        "color": "#00CED1"
+      }
+    ],
+    "specialistFairies": [
+      {
+        "name": "Raya",
+        "powers": ["Güç Büyüleri", "Doğa Bağlantısı"],
+        "specialization": "Güç ve Uyum",
+        "color": "#FF69B4"
+      },
+      {
+        "name": "Layla",
+        "powers": ["Illüzyon Büyüleri", "Beden Tasarımı"],
+        "specialization": "Illüzyon ve Görünüm",
+        "color": "#FFB6C1"
+      }
+    ],
+    "boyfriends": [
+      {
+        "name": "Sky",
+        "title": "Evryon Prensesi",
+        "specialty": "Strateji ve Liderlik",
+        "pairing": "Bloom"
+      },
+      {
+        "name": "Brandon",
+        "title": "Başkomutan",
+        "specialty": "Askeri Taktik",
+        "pairing": "Stella"
+      },
+      {
+        "name": "Helia",
+        "title": "Çetir Askeri",
+        "specialty": "Sanat ve Strateji",
+        "pairing": "Flora"
+      },
+      {
+        "name": "Roy",
+        "title": "Çetir Askeri",
+        "specialty": "Güç ve Diriliş",
+        "pairing": "Musa"
+      },
+      {
+        "name": "Nabu",
+        "title": "Banshee İmparatoru",
+        "specialty": "Büyülü Bilim",
+        "pairing": "Aisha"
+      },
+      {
+        "name": "Timmy",
+        "title": "Çetir Askeri",
+        "specialty": "Teknoloji",
+        "pairing": "Tecna"
+      }
+    ],
+    "villains": [
+      {
+        "name": "Trix - Icy",
+        "power": "Buzlu Büyü",
+        "specialization": "Soğuk ve Kontrol"
+      },
+      {
+        "name": "Trix - Darcy",
+        "power": "Karanlık Büyü",
+        "specialization": "Zihin Kontrol"
+      },
+      {
+        "name": "Trix - Stormy",
+        "power": "Fırtına Büyü",
+        "specialization": "Harita Kontrolü"
+      }
+    ]
+  },
+  "alfea_history": {
+    "founded": "Antik Çağlar",
+    "founder": "Faragonda",
+    "location": "Magix, Cloud Tower Bölgesi",
+    "purpose": "Sihirli Dönüşüm ve Büyü Sanatı Eğitimi",
+    "notable_graduates": [
+      "Bloom - Ateş Spesialist",
+      "Stella - Işık Spesialist",
+      "Flora - Doğa Spesialist",
+      "Musa - Ses Spesialist",
+      "Aisha - Su Spesialist",
+      "Tecna - Teknomaji Spesialist"
+    ],
+    "sister_institutions": [
+      "Red Fountain (Askeri Akademi)",
+      "Cloud Tower (Kötü Büyü Akademisi)"
+    ]
+  },
+  "color_palette": {
+    "primary": "#FFB6C1",
+    "secondary": "#DDA0DD",
+    "accent": "#FFD700",
+    "dark_bg": "#0f0a1a",
+    "light_text": "#ffffff",
+    "bloom_red": "#FF6B35",
+    "stella_gold": "#FFD700",
+    "flora_green": "#228B22",
+    "musa_purple": "#9B59B6",
+    "aisha_blue": "#4169E1",
+    "tecna_cyan": "#00CED1"
+  }
+}
